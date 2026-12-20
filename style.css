@@ -201,6 +201,11 @@ body.lock{overflow:hidden}
 @keyframes pop{from{opacity:0;transform:translateY(20px) scale(.98)}}
 
 /* RESPONSIVE */
+@media (min-width:1280px){
+  html{scroll-padding-top:80px}
+  .nav{padding:16px var(--pad);font-size:13px;white-space:nowrap}
+  .nav__links{gap:28px}
+}
 @media (max-width:900px){
   .nav{grid-template-columns:1fr auto auto;gap:20px;font-size:11px}
   .nav__loc,.nav__time{display:none}

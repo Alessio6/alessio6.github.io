@@ -62,7 +62,7 @@ section{position:relative;overflow:hidden}
 
 /* ABOUT */
 .about{padding:clamp(90px,14vw,190px) var(--pad) clamp(60px,8vw,110px);text-align:center}
-.statement{position:relative;max-width:900px;margin:0 auto;font-size:clamp(20px,2.6vw,34px);font-weight:500;line-height:1.22;letter-spacing:-.025em;text-transform:uppercase;text-wrap:balance}
+.statement{position:relative;max-width:900px;margin:0 auto;font-size:clamp(20px,2.6vw,34px);font-weight:500;line-height:1.25;letter-spacing:-.02em;text-wrap:balance}
 .about__actions{position:relative;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:clamp(50px,7vw,90px)}
 .pill{display:inline-flex;align-items:center;gap:14px;padding:6px 6px 6px 18px;border-radius:999px;background:#d9d9d6;color:var(--paper-ink);font-family:var(--mono);font-size:11px;letter-spacing:.04em;min-height:44px;transition:background .3s}
 .pill__icon{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--paper-ink);color:#fff;font-size:14px;transition:transform .35s var(--ease),background .3s}

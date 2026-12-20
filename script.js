@@ -48,12 +48,20 @@
   }
 
   // Scroll reveal
-  const targets = $$('.statement, .about__actions, .facts, .sec-title, .card, .timeline li, .skills__panel');
+  const targets = $$('.statement, .about__actions, .facts, .sec-title, .card, .result, .timeline li, .skills__panel');
   targets.forEach(t => t.classList.add('reveal'));
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
   }), { threshold: .12 });
   targets.forEach(t => io.observe(t));
+
+  // Results chart readout
+  const neat = $('#neatChart'), readout = $('output', neat), plot = $('.cols__bars', neat);
+  plot.addEventListener('pointermove', e => {
+    const col = e.target.closest('[data-g]');
+    if (col) readout.textContent = `${col.dataset.v} in generation ${col.dataset.g}`;
+  });
+  plot.addEventListener('pointerleave', () => { readout.textContent = ''; });
 
   // CV modal
   const modal = $('#cvModal'), frame = $('.modal__frame', modal);

@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -20,6 +20,7 @@
     <a href="#top">HOME/</a>
     <a href="#about">ABOUT/</a>
     <a href="#projects">PROJECTS/</a>
+    <a href="#results">RESULTS/</a>
     <a href="#skills">SKILLS/</a>
     <a href="#experience">EXPERIENCE/</a>
   </nav>
@@ -132,6 +133,123 @@
   </div>
 </section>
 
+<!-- RESULTS -->
+<section class="results light" id="results">
+  <h2 class="sec-title">THE RESULTS<br>BEHIND THE WORK</h2>
+
+  <article class="result">
+    <div class="result__intro">
+      <h3>DocuMind</h3>
+      <p>Vector search found the right passage in its top five results for every answerable question, and gave the most correct answers.</p>
+      <a class="result__link" href="https://github.com/Alessio6/DocuMind" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+    </div>
+    <div class="result__data">
+      <div class="bars">
+        <div class="bars__group">
+          <h4>Right passage in top five</h4>
+          <dl>
+            <div class="bar"><dt>Keyword</dt><dd><i style="width:92%" aria-hidden="true"></i><span>92%</span></dd></div>
+            <div class="bar bar--best"><dt>Vector</dt><dd><i style="width:100%" aria-hidden="true"></i><span>100%</span></dd></div>
+            <div class="bar"><dt>Hybrid</dt><dd><i style="width:98%" aria-hidden="true"></i><span>98%</span></dd></div>
+          </dl>
+        </div>
+        <div class="bars__group">
+          <h4>Correct answers</h4>
+          <dl>
+            <div class="bar"><dt>Keyword</dt><dd><i style="width:74%" aria-hidden="true"></i><span>74%</span></dd></div>
+            <div class="bar bar--best"><dt>Vector</dt><dd><i style="width:86%" aria-hidden="true"></i><span>86%</span></dd></div>
+            <div class="bar"><dt>Hybrid</dt><dd><i style="width:82%" aria-hidden="true"></i><span>82%</span></dd></div>
+          </dl>
+        </div>
+        <div class="bars__group">
+          <h4>Correct citations</h4>
+          <dl>
+            <div class="bar"><dt>Keyword</dt><dd><i style="width:67%" aria-hidden="true"></i><span>67%</span></dd></div>
+            <div class="bar"><dt>Vector</dt><dd><i style="width:84%" aria-hidden="true"></i><span>84%</span></dd></div>
+            <div class="bar bar--best"><dt>Hybrid</dt><dd><i style="width:85%" aria-hidden="true"></i><span>85%</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="result__note">Measured on a small hand-labelled benchmark: 60 questions, 10 of them deliberately unanswerable. The best score in each group is highlighted.</p>
+    </div>
+  </article>
+
+  <article class="result">
+    <div class="result__intro">
+      <h3>Computer Vision Research Platform</h3>
+      <p>The trained YOLO model finds and outlines fruit fly eyes, missing about 3 in every 100 on the validation images.</p>
+      <a class="result__link" href="https://github.com/Alessio6/FruitFlyeEye_Detection" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+    </div>
+    <div class="result__data">
+      <figure class="result__fig">
+        <img src="assets/fly-detection.jpg" width="1200" height="816" loading="lazy" alt="Electron microscope image of a fruit fly head, with the model's detected eyes, antennae and top eyes outlined in colour">
+        <figcaption>Example output: detected features outlined, with confidence scores.</figcaption>
+      </figure>
+      <dl class="result__stats">
+        <div><dt>Precision</dt><dd>95.5%</dd></div>
+        <div><dt>Recall</dt><dd>96.7%</dd></div>
+        <div><dt>mAP@50</dt><dd>99.3%</dd></div>
+        <div><dt>mAP@50–95</dt><dd>83.6%</dd></div>
+      </dl>
+      <p class="result__note">Bounding-box scores on the validation set, for the eye model used in the app.</p>
+    </div>
+  </article>
+
+  <!-- THESIS: figures from the Colab notebook on Google Drive -->
+  <article class="result">
+    <div class="result__intro">
+      <h3>Human Activity Recognition</h3>
+      <p><strong>This is my MSc thesis.</strong> It recognises 18 everyday activities, from sitting to climbing stairs, using phone motion sensors. The purpose was to improve transparency and interpretability by adding readable rules to a machine learning model, while keeping its scores about the same.</p>
+      <p>The hybrid model stayed close: 89.3% accuracy against 90.7% for XGBoost alone. Readable rules made 7% of its decisions, so each of those can be traced to a specific rule.</p>
+    </div>
+    <div class="result__data">
+      <div class="bars bars--long">
+        <div class="bars__group">
+          <h4>Accuracy</h4>
+          <dl>
+            <div class="bar bar--best"><dt>XGBoost alone</dt><dd><i style="width:90.7%" aria-hidden="true"></i><span>90.7%</span></dd></div>
+            <div class="bar"><dt>XGBoost with rule inputs</dt><dd><i style="width:89.8%" aria-hidden="true"></i><span>89.8%</span></dd></div>
+            <div class="bar"><dt>Hybrid: rules first</dt><dd><i style="width:89.3%" aria-hidden="true"></i><span>89.3%</span></dd></div>
+          </dl>
+        </div>
+        <div class="bars__group">
+          <h4>Macro-F1 (every activity counts equally)</h4>
+          <dl>
+            <div class="bar bar--best"><dt>XGBoost alone</dt><dd><i style="width:90.8%" aria-hidden="true"></i><span>90.8%</span></dd></div>
+            <div class="bar"><dt>XGBoost with rule inputs</dt><dd><i style="width:89.7%" aria-hidden="true"></i><span>89.7%</span></dd></div>
+            <div class="bar"><dt>Hybrid: rules first</dt><dd><i style="width:88.8%" aria-hidden="true"></i><span>88.8%</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="result__note">Measured on 4,150 held-out three-second recordings from the public KU-HAR dataset. The split was random, so the same person may appear in both training and test data.</p>
+    </div>
+  </article>
+
+  <article class="result">
+    <div class="result__intro">
+      <h3>Autonomous AI Agent</h3>
+      <p>NEAT evolved neural networks to drive a car in the CARLA simulator. Only 1 of the first 40 drivers lasted a full 60 seconds; the best generations reached 16, though progress was uneven.</p>
+      <a class="result__link" href="https://github.com/Alessio6/NEAT-self-Driving-CARLA" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+    </div>
+    <div class="result__data">
+      <figure class="cols" id="neatChart">
+        <figcaption>Drivers lasting the full 60 seconds, out of 40 per generation <output aria-hidden="true"></output></figcaption>
+        <div class="cols__plot" role="img" aria-label="Column chart over 50 generations without traffic. The count starts at 1, peaks at 16 in generations 14 and 50, and swings widely in between, with several generations at zero.">
+          <span style="bottom:100%">16</span><span style="bottom:50%">8</span><span style="bottom:0">0</span>
+          <div class="cols__bars"><i data-g="1" data-v="1"><b style="height:6.25%"></b></i><i data-g="2" data-v="0"><b style="height:0%"></b></i><i data-g="3" data-v="0"><b style="height:0%"></b></i><i data-g="4" data-v="1"><b style="height:6.25%"></b></i><i data-g="5" data-v="2"><b style="height:12.5%"></b></i><i data-g="6" data-v="1"><b style="height:6.25%"></b></i><i data-g="7" data-v="2"><b style="height:12.5%"></b></i><i data-g="8" data-v="0"><b style="height:0%"></b></i><i data-g="9" data-v="1"><b style="height:6.25%"></b></i><i data-g="10" data-v="0"><b style="height:0%"></b></i><i data-g="11" data-v="3"><b style="height:18.75%"></b></i><i data-g="12" data-v="0"><b style="height:0%"></b></i><i data-g="13" data-v="1"><b style="height:6.25%"></b></i><i data-g="14" data-v="16"><b style="height:100%"></b></i><i data-g="15" data-v="2"><b style="height:12.5%"></b></i><i data-g="16" data-v="6"><b style="height:37.5%"></b></i><i data-g="17" data-v="5"><b style="height:31.25%"></b></i><i data-g="18" data-v="5"><b style="height:31.25%"></b></i><i data-g="19" data-v="9"><b style="height:56.25%"></b></i><i data-g="20" data-v="9"><b style="height:56.25%"></b></i><i data-g="21" data-v="4"><b style="height:25%"></b></i><i data-g="22" data-v="7"><b style="height:43.75%"></b></i><i data-g="23" data-v="7"><b style="height:43.75%"></b></i><i data-g="24" data-v="14"><b style="height:87.5%"></b></i><i data-g="25" data-v="0"><b style="height:0%"></b></i><i data-g="26" data-v="0"><b style="height:0%"></b></i><i data-g="27" data-v="9"><b style="height:56.25%"></b></i><i data-g="28" data-v="3"><b style="height:18.75%"></b></i><i data-g="29" data-v="2"><b style="height:12.5%"></b></i><i data-g="30" data-v="12"><b style="height:75%"></b></i><i data-g="31" data-v="0"><b style="height:0%"></b></i><i data-g="32" data-v="11"><b style="height:68.75%"></b></i><i data-g="33" data-v="9"><b style="height:56.25%"></b></i><i data-g="34" data-v="2"><b style="height:12.5%"></b></i><i data-g="35" data-v="9"><b style="height:56.25%"></b></i><i data-g="36" data-v="14"><b style="height:87.5%"></b></i><i data-g="37" data-v="0"><b style="height:0%"></b></i><i data-g="38" data-v="3"><b style="height:18.75%"></b></i><i data-g="39" data-v="4"><b style="height:25%"></b></i><i data-g="40" data-v="5"><b style="height:31.25%"></b></i><i data-g="41" data-v="0"><b style="height:0%"></b></i><i data-g="42" data-v="0"><b style="height:0%"></b></i><i data-g="43" data-v="3"><b style="height:18.75%"></b></i><i data-g="44" data-v="1"><b style="height:6.25%"></b></i><i data-g="45" data-v="5"><b style="height:31.25%"></b></i><i data-g="46" data-v="0"><b style="height:0%"></b></i><i data-g="47" data-v="11"><b style="height:68.75%"></b></i><i data-g="48" data-v="0"><b style="height:0%"></b></i><i data-g="49" data-v="3"><b style="height:18.75%"></b></i><i data-g="50" data-v="16"><b style="height:100%"></b></i></div>
+        </div>
+        <div class="cols__x" aria-hidden="true"><span>Generation 1</span><span>50</span></div>
+      </figure>
+      <dl class="result__stats">
+        <div><dt>First generation</dt><dd>1<span>/40</span></dd></div>
+        <div><dt>Best generation</dt><dd>16<span>/40</span></dd></div>
+        <div><dt>Best with traffic</dt><dd>9<span>/40</span></dd></div>
+      </dl>
+      <p class="result__note">From the first version's training log. Scores varied widely between generations. Traffic runs added 30 other cars over a further 30 generations.</p>
+    </div>
+  </article>
+</section>
+
 <!-- SKILLS (process-style selector) -->
 <section class="skills dark" id="skills">
   <div class="skills__stage">
@@ -224,6 +342,6 @@
   </div>
 </div>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>

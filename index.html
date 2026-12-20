@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alessio Maggio — AI & Machine Learning</title>
+<meta name="description" content="Alessio Maggio — MSc Artificial Intelligence graduate (Oxford Brookes). Machine learning, computer vision and software engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <span class="nav__id">ALESSIO MAGGIO</span>
+  <span class="nav__loc">BASINGSTOKE, UK</span>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#top">HOME/</a>
+    <a href="#about">ABOUT/</a>
+    <a href="#projects">PROJECTS/</a>
+    <a href="#skills">SKILLS/</a>
+    <a href="#experience">EXPERIENCE/</a>
+  </nav>
+  <span class="nav__time" id="clock" aria-hidden="true">--:-- UK</span>
+  <a class="nav__cta" href="#contact">LET'S TALK</a>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero dark">
+  <div class="ring ring--hero" aria-hidden="true"></div>
+  <span class="mark mark--tl" aria-hidden="true">//</span>
+  <span class="mark mark--tr" aria-hidden="true">//</span>
+  <span class="mark mark--bl" aria-hidden="true">//</span>
+  <span class="mark mark--br" aria-hidden="true">//</span>
+
+  <h1 class="hero__name">
+    <span class="hero__first">ALESSIO</span>
+    <span class="hero__last">MAGGIO</span>
+  </h1>
+  <img class="hero__photo" src="assets/portrait-smile.jpg" width="570" height="570" alt="Portrait of Alessio Maggio smiling, wearing a navy blazer">
+
+  <p class="hero__role">MSc Artificial Intelligence<br>Machine Learning &middot; Computer Vision &middot; Software</p>
+  <a class="hero__mail" href="mailto:alessiolmaggio@gmail.com">alessiolmaggio@gmail.com</a>
+  <a class="hero__scroll" href="#about">SCROLL DOWN</a>
+</section>
+
+<!-- ABOUT -->
+<section class="about light" id="about">
+  <div class="ring ring--about" aria-hidden="true"></div>
+  <p class="statement">
+    Hi! I'm an AI graduate focused on turning data into useful, reliable systems.
+    From computer vision for research to LLM document tools, I build models that are
+    measured, explained and put to use. MSc and BSc (Hons) from Oxford Brookes.
+  </p>
+  <div class="about__actions">
+    <button class="pill" type="button" data-open-cv>
+      <span class="pill__label">VIEW MY CV</span>
+      <span class="pill__icon" aria-hidden="true">&#8599;</span>
+    </button>
+    <a class="pill pill--ghost" href="assets/Alessio_Maggio_CV.pdf" download>
+      <span class="pill__label">DOWNLOAD PDF</span>
+      <span class="pill__icon" aria-hidden="true">&#8595;</span>
+    </a>
+  </div>
+
+  <dl class="facts">
+    <div><dt>Degree</dt><dd>MSc Artificial Intelligence<br>2025 – 2026</dd></div>
+    <div><dt>Undergraduate</dt><dd>BSc (Hons) AI, 2:1<br>Student Prize winner</dd></div>
+    <div><dt>Languages</dt><dd>Italian (native)<br>English (fluent)</dd></div>
+    <div><dt>Off the clock</dt><dd>American football &middot; powerlifting<br>photography &middot; fishing</dd></div>
+  </dl>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects light" id="projects">
+  <h2 class="sec-title">SHOWCASING THE WORK<br>THROUGH EVERY PROJECT</h2>
+
+  <div class="grid">
+    <article class="card card--wide" tabindex="0">
+      <span class="card__num">01/</span>
+      <h3>DocuMind</h3>
+      <p class="card__sub">Technical document intelligence</p>
+      <p>End-to-end LLM app for technical PDF question answering: ingestion, BM25-style retrieval, evidence-grounded answers with page-level citations, citation-ID validation and extractive fallback. Keyword, vector and hybrid retrieval benchmarked on a labelled QA set.</p>
+      <ul class="tags"><li>Python</li><li>Docker</li><li>Streamlit</li><li>LLM</li><li>RAG</li></ul>
+    </article>
+
+    <article class="card card--dark" tabindex="0">
+      <span class="card__num">02/</span>
+      <h3>UK AI &amp; Data Job Market</h3>
+      <p class="card__sub">Ongoing personal project</p>
+      <p>Daily pipeline from the Adzuna API into DuckDB. Skill-demand analysis across London, the rest of the UK and remote, with salary-band models (MLflow, FastAPI) and an LLM CV-to-job matcher in development.</p>
+      <ul class="tags"><li>DuckDB</li><li>PyTorch</li><li>MLflow</li><li>FastAPI</li></ul>
+    </article>
+
+    <article class="card" tabindex="0">
+      <span class="card__num">03/</span>
+      <h3>Computer Vision Research Platform</h3>
+      <p class="card__sub">~90% detection accuracy</p>
+      <p>YOLO model that detects and measures Drosophila fly images, wrapped in an authenticated Flask app that stores results in SQLite.</p>
+      <ul class="tags"><li>YOLO</li><li>OpenCV</li><li>Flask</li><li>SQLite</li></ul>
+    </article>
+
+    <article class="card" tabindex="0">
+      <span class="card__num">04/</span>
+      <h3>Human Activity Recognition</h3>
+      <p class="card__sub">Wearable sensor data</p>
+      <p>Hybrid RIPPER rule learner with an XGBoost fallback, balancing interpretability against accuracy, macro-F1 and rule coverage.</p>
+      <ul class="tags"><li>Scikit-learn</li><li>XGBoost</li><li>Python</li></ul>
+    </article>
+
+    <article class="card" tabindex="0">
+      <span class="card__num">05/</span>
+      <h3>Autonomous AI Agent</h3>
+      <p class="card__sub">Neuroevolution</p>
+      <p>An agent trained with NEAT to learn navigation strategies in custom environments.</p>
+      <ul class="tags"><li>NEAT</li><li>Python</li></ul>
+    </article>
+
+    <article class="card card--full" tabindex="0">
+      <span class="card__num">06/</span>
+      <h3>Student Project Manager</h3>
+      <p class="card__sub">Mobile app, team lead</p>
+      <p>Flutter and Firebase app where students submit projects and teachers review them.</p>
+      <ul class="tags"><li>Flutter</li><li>Firebase</li></ul>
+    </article>
+  </div>
+</section>
+
+<!-- SKILLS (process-style selector) -->
+<section class="skills dark" id="skills">
+  <div class="skills__stage">
+    <div class="ring ring--skills" aria-hidden="true"></div>
+    <h2 class="sec-title sec-title--center">WHAT I BRING<br>TO THE TABLE</h2>
+
+    <div class="skills__counter" aria-hidden="true"><span id="skCur">01</span><span class="dim">/06</span></div>
+
+    <div class="skills__panel" id="skillPanel" aria-live="polite"></div>
+
+    <ul class="skills__list" role="tablist" aria-label="Skill areas" id="skillList"></ul>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="marquee__track"><span>/MY TOOLKIT/</span><span>/MY TOOLKIT/</span><span>/MY TOOLKIT/</span><span>/MY TOOLKIT/</span></div></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="exp light" id="experience">
+  <h2 class="sec-title">EXPERIENCE<br>&amp; EDUCATION</h2>
+  <ol class="timeline">
+    <li>
+      <span class="timeline__date">Sep 2025 – Sep 2026</span>
+      <div>
+        <h3>MSc Artificial Intelligence</h3>
+        <p class="muted">Oxford Brookes University</p>
+        <p>Machine learning, statistical modelling, data science, software engineering and autonomous systems.</p>
+      </div>
+    </li>
+    <li>
+      <span class="timeline__date">Feb 2025 – Sep 2025</span>
+      <div>
+        <h3>Customer Success Associate</h3>
+        <p class="muted">Bottomline Technologies &middot; Theale</p>
+        <p>Supported enterprise fintech clients through onboarding, adoption and issue resolution. Led customer meetings and service reviews, and acted as the liaison between customers and technical teams.</p>
+      </div>
+    </li>
+    <li>
+      <span class="timeline__date">Undergraduate</span>
+      <div>
+        <h3>BSc (Hons) Artificial Intelligence, 2:1</h3>
+        <p class="muted">Oxford Brookes University</p>
+        <p>Awarded the School of Engineering, Computing and Mathematics Student Prize as the best performing student on the course.</p>
+      </div>
+    </li>
+    <li>
+      <span class="timeline__date">Oct 2019 – Feb 2025</span>
+      <div>
+        <h3>Waiter</h3>
+        <p class="muted">Pizza Express &middot; Basingstoke</p>
+        <p>Five years of fast-paced customer service, building communication, teamwork and problem-solving.</p>
+      </div>
+    </li>
+    <li>
+      <span class="timeline__date">University</span>
+      <div>
+        <h3>Starting Running Back</h3>
+        <p class="muted">Oxford Brookes American Football (Division One) &amp; Oxford Men's team</p>
+        <p>Leadership, discipline and teamwork in competitive environments.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- CONTACT -->
+<section class="contact dark" id="contact">
+  <p class="eyebrow">Open to AI, machine learning and software roles</p>
+  <a class="contact__mail" href="mailto:alessiolmaggio@gmail.com">LET'S<br>TALK/</a>
+  <div class="contact__row">
+    <a href="mailto:alessiolmaggio@gmail.com">alessiolmaggio@gmail.com</a>
+    <a href="https://linkedin.com/in/alessiomaggio" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+    <a href="https://github.com/Alessio6" target="_blank" rel="noopener">GitHub &#8599;</a>
+    <button type="button" class="linklike" data-open-cv>View CV &#8599;</button>
+  </div>
+  <p class="foot">&copy; <span id="yr">2026</span> Alessio Maggio &middot; Basingstoke, UK</p>
+</section>
+</main>
+
+<!-- CV MODAL -->
+<div class="modal" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvTitle" hidden>
+  <div class="modal__backdrop" data-close-cv></div>
+  <div class="modal__box">
+    <div class="modal__bar">
+      <h2 id="cvTitle">Curriculum Vitae</h2>
+      <div class="modal__btns">
+        <a class="pill pill--sm" href="assets/Alessio_Maggio_CV.pdf" download><span class="pill__label">DOWNLOAD</span><span class="pill__icon" aria-hidden="true">&#8595;</span></a>
+        <button class="pill pill--sm pill--ghost" type="button" data-close-cv id="cvClose"><span class="pill__label">CLOSE</span><span class="pill__icon" aria-hidden="true">&#10005;</span></button>
+      </div>
+    </div>
+    <iframe class="modal__frame" title="Alessio Maggio CV (PDF)" data-src="assets/Alessio_Maggio_CV.pdf#view=FitH"></iframe>
+    <p class="modal__fallback">Can't see the PDF? <a href="assets/Alessio_Maggio_CV.pdf" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+  </div>
+</div>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>

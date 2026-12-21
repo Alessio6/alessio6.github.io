@@ -35,7 +35,7 @@ section{position:relative;overflow:hidden}
 .nav__cta{justify-self:end}
 
 /* HERO */
-.hero{min-height:100svh;display:grid;place-items:center;padding:110px var(--pad) 90px;isolation:isolate}
+.hero{min-height:100svh;display:grid;place-items:center;padding:140px var(--pad);isolation:isolate}
 .hero__name{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;width:100%;max-width:1500px;
   font-weight:500;font-size:clamp(56px,12.2vw,200px);line-height:.85;letter-spacing:-.055em}
 .hero__first,.hero__last{display:block;opacity:0;transform:translateY(40px);animation:rise 1s var(--ease) .15s forwards}
